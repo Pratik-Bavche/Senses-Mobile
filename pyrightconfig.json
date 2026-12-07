@@ -1,0 +1,19 @@
+{
+  "include": [
+    "server",
+    "agent"
+  ],
+  "exclude": [
+    "**/node_modules",
+    "**/.venv",
+    "**/venv",
+    "**/__pycache__"
+  ],
+  "extraPaths": [
+    "server"
+  ],
+  "venvPath": ".",
+  "venv": ".venv",
+  "pythonVersion": "3.9",
+  "typeCheckingMode": "basic"
+}

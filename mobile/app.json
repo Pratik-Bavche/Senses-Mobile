@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "SENSES AI",
+    "slug": "senses-ai",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": false
+    },
+    "android": {
+      "edgeToEdgeEnabled": true,
+      "usesCleartextTraffic": true
+    }
+  }
+}
